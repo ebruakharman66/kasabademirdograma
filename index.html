@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasaba Demir Doğrama | Demir İşleri &amp; Metal İmalat</title>
+<meta name="description" content="Kuşadası Davutlar'da 40 yılı aşkın tecrübeyle demir kapı, korkuluk, merdiven, çatı ve özel metal imalatı. Kasaba Demir Doğrama - ölçüden montaja güvenilir hizmet.">
+<meta property="og:title" content="Kasaba Demir Doğrama | Demir İşleri & Metal İmalat">
+<meta property="og:description" content="Kuşadası Davutlar'da 40 yılı aşkın tecrübeyle demir kapı, korkuluk, merdiven ve özel metal imalatı.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://kasabademirdograma.netlify.app/gorseller/kapak.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+  --charcoal:#111827;
+  --charcoal-2:#1f2937;
+  --steel:#374151;
+  --steel-light:#6b7280;
+  --paper:#f4f5f7;
+  --paper-2:#e5e7eb;
+  --ink:#1f2937;
+  --muted:#4b5563;
+  --line:#d1d5db;
+  --ember:#c1521f;
+  --ember-dark:#8f3c15;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Work Sans',sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+  animation:pageEnter .7s ease both;
+}
+@keyframes pageEnter{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+
+h1,h2,h3,.eyebrow,.logo,.nav button,.btn{
+  font-family:'Oswald',sans-serif;
+  text-transform:uppercase;
+  letter-spacing:0.04em;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px;}
+
+/* perçin köşe motifi */
+.riveted{position:relative;}
+.riveted::before,.riveted::after{
+  content:"";position:absolute;width:6px;height:6px;border-radius:50%;
+  background:var(--steel-light);opacity:.55;
+}
+.riveted::before{top:10px;left:10px;}
+.riveted::after{top:10px;right:10px;}
+.riveted .rivet-b1,.riveted .rivet-b2{
+  position:absolute;width:6px;height:6px;border-radius:50%;
+  background:var(--steel-light);opacity:.55;bottom:10px;
+}
+.riveted .rivet-b1{left:10px;}
+.riveted .rivet-b2{right:10px;}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--charcoal);border-bottom:3px solid var(--ember);}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 32px;max-width:1120px;margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand-mark{
+  width:40px;height:40px;flex:none;background:var(--ember);
+  clip-path:polygon(15% 0,100% 0,85% 100%,0 100%);
+  display:flex;align-items:center;justify-content:center;
+}
+.brand-mark span{font-family:'Oswald',sans-serif;font-weight:700;color:var(--charcoal);font-size:18px;}
+.brand-text .logo{color:#f3f0e8;font-size:19px;font-weight:600;line-height:1.1;}
+.brand-text .logo-sub{color:#9a978d;font-size:11px;letter-spacing:.14em;margin-top:2px;}
+.nav{display:flex;gap:6px;}
+.nav button{
+  background:none;border:none;cursor:pointer;
+  color:#e8e5db;font-size:13px;font-weight:500;
+  padding:10px 18px;letter-spacing:.08em;
+  border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.nav button:hover{color:#fff;}
+.nav button.active{color:var(--ember);border-color:var(--ember);}
+
+/* hero */
+.hero{
+  background:
+    repeating-linear-gradient(115deg,rgba(255,255,255,0.05) 0 2px,transparent 2px 26px),
+    linear-gradient(180deg,var(--charcoal) 0%,var(--charcoal-2) 100%);
+  color:#f3f0e8;padding:88px 0 96px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;
+  border:50px solid rgba(193,82,31,0.14);transform:rotate(20deg);
+}
+.hero .wrap{position:relative;z-index:2;}
+.eyebrow{
+  color:var(--ember);font-size:12px;font-weight:600;letter-spacing:.18em;
+  display:flex;align-items:center;gap:10px;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--ember);display:inline-block;}
+.hero h1{font-size:clamp(34px,5.4vw,58px);font-weight:700;line-height:1.06;max-width:820px;color:#f7f5ef;}
+.hero h1 em{font-style:normal;color:var(--ember);}
+.hero p.lead{
+  font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;
+  color:#d8d5ca;font-size:17px;max-width:560px;margin-top:22px;
+}
+.hero-actions{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:13px;font-weight:600;letter-spacing:.09em;
+  padding:15px 28px;cursor:pointer;border:none;
+  transition:transform .2s,background .2s;
+}
+.btn-primary{background:var(--ember);color:#fff;}
+.btn-primary:hover{background:var(--ember);color:var(--charcoal);}
+.btn-outline{background:transparent;color:#f3f0e8;border:1px solid #55534b;}
+.btn-outline:hover{border-color:var(--ember);color:var(--ember);}
+
+.stat-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin-top:64px;border-top:1px solid #34362f;padding-top:32px;gap:24px;
+}
+.stat-strip div .num{font-family:'Oswald',sans-serif;font-size:32px;font-weight:600;color:#f3f0e8;}
+.stat-strip div .lbl{font-size:12px;color:#9a978d;letter-spacing:.06em;text-transform:uppercase;margin-top:4px;}
+
+/* bölüm */
+section.block{padding:80px 0;}
+.block-head{max-width:600px;margin-bottom:48px;}
+.block-head .eyebrow{color:var(--ember-dark);}
+.block-head h2{font-size:clamp(26px,3.4vw,36px);font-weight:600;color:var(--ink);}
+.block-head p{
+  font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;
+  color:var(--muted);margin-top:14px;font-size:15.5px;max-width:560px;
+}
+
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start;}
+.about-grid p{color:var(--muted);font-size:15.5px;margin-bottom:14px;}
+.about-points{display:flex;flex-direction:column;gap:18px;}
+.about-point{background:#fff;border:1px solid var(--line);padding:20px 22px;}
+.about-point .t{font-size:14px;font-weight:600;color:var(--ink);letter-spacing:.03em;font-family:'Oswald',sans-serif;text-transform:uppercase;}
+.about-point .d{font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;color:var(--muted);font-size:13.5px;margin-top:6px;}
+
+/* katalog */
+.cut-divider{height:34px;background:var(--charcoal);clip-path:polygon(0 0,100% 40%,100% 100%,0 60%);}
+section.catalog{background:var(--charcoal);color:#f3f0e8;padding-top:56px;}
+.catalog .block-head .eyebrow{color:var(--ember);}
+.catalog .block-head h2{color:#f3f0e8;}
+.catalog .block-head p{color:#a9a69c;}
+.cat-grid{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:1px;
+  background:#2d2f2b;border:1px solid #2d2f2b;
+}
+.cat-card{background:var(--charcoal-2);padding:30px 24px 26px;transition:background .2s;cursor:pointer;}
+.cat-card:hover{background:#2a2c2f;}
+.cat-card svg{width:34px;height:34px;color:var(--ember);stroke-width:1.4;}
+.cat-card img.cat-icon-img{
+  width:34px;
+  height:34px;
+  object-fit:contain;
+  filter:brightness(0) saturate(100%)
+         invert(43%) sepia(78%) saturate(1600%)
+         hue-rotate(355deg) brightness(92%) contrast(91%);
+}
+.cat-card h3{font-size:14.5px;font-weight:600;color:#f3f0e8;margin-top:18px;letter-spacing:.03em;}
+.cat-card p{
+  font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;
+  color:#928f85;font-size:13px;margin-top:8px;line-height:1.55;
+}
+
+/* galeri (modal) */
+.modal-overlay{
+  display:none;position:fixed;inset:0;background:rgba(10,10,10,.85);
+  z-index:100;align-items:center;justify-content:center;padding:24px;
+}
+.modal-overlay.active{display:flex;}
+.modal-box{
+  background:var(--paper);max-width:820px;width:100%;
+  max-height:85vh;overflow-y:auto;padding:32px;position:relative;
+}
+.modal-close{
+  position:absolute;top:16px;right:16px;background:var(--charcoal);color:#fff;
+  border:none;width:32px;height:32px;font-size:16px;cursor:pointer;
+}
+.modal-box h3{font-size:20px;font-weight:600;color:var(--ink);margin-bottom:18px;}
+.modal-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.modal-gallery img{width:100%;height:200px;object-fit:cover;border:1px solid var(--line);}
+.modal-empty{
+  font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;
+  color:var(--muted);font-size:14px;grid-column:1 / -1;padding:20px 0;
+}
+
+/* neden biz */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.why-card{background:#fff;border:1px solid var(--line);padding:28px 24px 28px 60px;position:relative;}
+.why-card .idx{
+  position:absolute;left:22px;top:26px;
+  font-family:'Oswald',sans-serif;font-size:22px;font-weight:700;color:var(--line);
+}
+.why-card h3{font-size:15px;font-weight:600;color:var(--ink);}
+.why-card p{font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;color:var(--muted);font-size:13.5px;margin-top:8px;}
+
+/* cta */
+.cta-band{background:var(--ember);color:#fff;padding:50px 0;}
+.cta-band .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;}
+.cta-band h2{font-size:24px;font-weight:600;color:#fff;}
+.cta-band p{font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;color:#fbe4d7;margin-top:6px;font-size:14.5px;}
+.cta-band .btn-outline{border-color:rgba(255,255,255,.6);color:#fff;}
+.cta-band .btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff;color:#fff;}
+
+/* iletişim */
+.contact-hero{background:var(--charcoal);color:#f3f0e8;padding:64px 0 56px;}
+.contact-hero .eyebrow{color:var(--ember);}
+.contact-hero h1{font-size:clamp(30px,4.6vw,44px);font-weight:700;color:#f7f5ef;}
+.contact-hero p{font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;color:#bdbab0;margin-top:14px;max-width:520px;font-size:15.5px;}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;border:1px solid var(--line);}
+.contact-info{background:#fff;padding:44px 40px;border-right:1px solid var(--line);}
+.info-row{display:flex;gap:16px;margin-bottom:28px;}
+.info-row svg{width:20px;height:20px;color:var(--ember);flex:none;margin-top:2px;}
+.info-row .lt{font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;}
+.info-row .lv{font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;font-size:15px;color:var(--ink);margin-top:4px;}
+.lv small{font-size:11px;color:var(--steel-light);margin-left:6px;}
+.hours-table{margin-top:6px;font-family:'Work Sans',sans-serif;font-size:13.5px;color:var(--muted);}
+.hours-table div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed var(--line);max-width:260px;}
+.contact-form{background:var(--paper-2);padding:44px 40px;}
+.contact-form h2{font-size:19px;font-weight:600;color:var(--ink);margin-bottom:22px;}
+.field{margin-bottom:18px;}
+.field label{
+  display:block;font-size:11.5px;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:7px;font-family:'Oswald',sans-serif;
+}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);background:#fff;
+  padding:12px 14px;font-family:'Work Sans',sans-serif;font-size:14px;color:var(--ink);
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--ember);}
+.field textarea{resize:vertical;min-height:100px;}
+.form-note{font-family:'Work Sans',sans-serif;font-size:12.5px;color:var(--muted);margin-top:14px;}
+.map-box{border:1px solid var(--line);border-top:none;height:300px;width:100%;}
+
+footer{background:var(--charcoal);color:#8f8c82;padding:36px 0;}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+footer .f-brand{color:#d8d5ca;font-size:13px;font-weight:600;letter-spacing:.06em;font-family:'Oswald',sans-serif;text-transform:uppercase;}
+footer .f-meta{font-size:12.5px;}
+
+.page{display:none;}
+.page.active{display:block;animation:fadeUp .7s ease both;}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* WhatsApp butonu */
+.whatsapp-btn{
+  position:fixed;bottom:30px;right:30px;width:60px;height:60px;
+  background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:28px;box-shadow:0 4px 12px rgba(37,211,102,0.4);
+  transition:all .3s ease;z-index:999;color:#fff;
+}
+.whatsapp-btn:hover{background:#20ba5a;transform:scale(1.1);box-shadow:0 6px 16px rgba(37,211,102,0.6);}
+
+/* Yukarı çık butonu */
+.scroll-to-top{
+  position:fixed;bottom:100px;left:30px;width:50px;height:50px;
+  background:var(--charcoal);border:none;border-radius:50%;color:#fff;
+  font-size:20px;cursor:pointer;display:none;align-items:center;justify-content:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);transition:all .3s ease;z-index:998;
+}
+.scroll-to-top.show{display:flex;}
+.scroll-to-top:hover{background:var(--ember);transform:translateY(-5px);box-shadow:0 6px 16px rgba(0,0,0,0.3);}
+
+/* önce / sonra */
+.before-after-section{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.ba-slider-container{position:relative;}
+.ba-track{display:flex;gap:24px;overflow-x:auto;scroll-behavior:smooth;padding-bottom:16px;scrollbar-width:none;}
+.ba-track::-webkit-scrollbar{display:none;}
+.ba-card{flex:0 0 calc(50% - 12px);min-width:300px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;cursor:pointer;}
+.ba-images{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);}
+.ba-img-box{position:relative;height:220px;overflow:hidden;}
+.ba-img-box img{width:100%;height:100%;object-fit:cover;}
+.ba-tag{
+  position:absolute;top:10px;left:10px;font-family:'Oswald',sans-serif;
+  font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  padding:4px 8px;color:#fff;z-index:2;
+}
+.tag-before{background:rgba(17,24,39,0.85);}
+.tag-after{background:var(--ember);}
+.ba-info{padding:20px;}
+.ba-info h3{font-size:16px;font-weight:600;color:var(--ink);}
+.ba-info p{font-family:'Work Sans',sans-serif;text-transform:none;letter-spacing:normal;color:var(--muted);font-size:13.5px;margin-top:6px;}
+.ba-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;}
+.ba-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink);
+  width:40px;height:40px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:all .2s;
+}
+.ba-btn:hover{background:var(--ember);color:#fff;border-color:var(--ember);}
+
+/* mobil uyum */
+@media (max-width:1000px){
+  .cat-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:860px){
+  .about-grid,.contact-grid,.why-grid{grid-template-columns:1fr;}
+  .about-grid{gap:32px;}
+  .stat-strip{grid-template-columns:repeat(2,1fr);}
+  .contact-info{border-right:none;border-bottom:1px solid var(--line);}
+  .contact-info,.contact-form{padding:32px 22px;}
+  .modal-gallery{grid-template-columns:1fr;}
+  .hero{padding:64px 0 72px;}
+  .wrap{padding:0 20px;}
+  .header-inner{padding:14px 20px;}
+  section.block{padding:56px 0;}
+  .scroll-to-top{bottom:90px;left:20px;width:45px;height:45px;font-size:18px;}
+  .whatsapp-btn{bottom:20px;right:20px;width:50px;height:50px;font-size:24px;}
+}
+@media (max-width:768px){
+  .ba-card{flex:0 0 100%;min-width:0;}
+}
+@media (max-width:600px){
+  .header-inner{flex-direction:column;gap:12px;align-items:flex-start;}
+  .nav{width:100%;justify-content:flex-start;}
+}
+@media (max-width:480px){
+  .cat-grid{grid-template-columns:1fr;}
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Kasaba Demir Doğrama",
+  "image": "https://kasabademirdograma.netlify.app/gorseller/kapak.jpg",
+  "telephone": "+905446572333",
+  "email": "iletisim@kasabademirdograma.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Davutlar San. Sit. 3. Sok. No:4",
+    "addressLocality": "Kuşadası",
+    "postalCode": "09400",
+    "addressRegion": "Aydın",
+    "addressCountry": "TR"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "15:00"}
+  ],
+  "priceRange": "$$"
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-mark"><span>K</span></div>
+      <div class="brand-text">
+        <div class="logo">Kasaba Demir Doğrama</div>
+        <div class="logo-sub">Demir &amp; Metal İmalat Atölyesi</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button data-page="home" class="active">Ana Sayfa</button>
+      <button data-page="contact">İletişim</button>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= ANA SAYFA ================= -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">1985'ten beri kasabanın demircisi</div>
+      <h1>Demire şekil veriyor, <em>işe değer</em> katıyoruz</h1>
+      <p class="lead">Kapıdan korkuluğa, çatı konstrüksiyonundan bahçe tel örgüsüne kadar her metal işini kendi atölyemizde, ustalık ve sabırla üretiyoruz.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="goPage('contact')">Teklif İste</button>
+        <button class="btn btn-outline" onclick="document.getElementById('katalog').scrollIntoView({behavior:'smooth'})">Ürünleri Gör</button>
+      </div>
+      <div class="stat-strip">
+        <div><div class="num" data-target="40" data-suffix="+">0</div><div class="lbl">Yıllık Tecrübe</div></div>
+        <div><div class="num" data-target="1200" data-suffix="+">0</div><div class="lbl">Tamamlanan Proje</div></div>
+        <div><div class="num" data-target="100" data-suffix="%">0</div><div class="lbl">Atölyede İmalat</div></div>
+        <div><div class="num">7/24</div><div class="lbl">Servis Desteği</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">Hakkımızda</div>
+        <h2 style="font-size:28px;font-weight:600;margin-bottom:18px;">Aile işletmesinden kasabanın güvenilir demircisine</h2>
+        <p>Kasaba Demir Doğrama, 1985 yılında küçük bir atölyede başladığı yolculuğuna 40 yılı aşkın tecrübeyle bugün de aynı titizlikle devam ediyor. Kapı, korkuluk, merdiven, çatı ve özel metal imalat işlerinde, malzemeden işçiliğe kadar her aşamayı kendi çatımız altında yürütüyoruz.</p>
+        <p>Ölçüden montaja tüm süreci tek elden yönetiyor, işi zamanında ve söz verdiğimiz şekilde teslim ediyoruz. Kasaba ve çevresindeki yüzlerce ev, işyeri ve inşaatta imzamız var.</p>
+      </div>
+      <div class="about-points">
+        <div class="about-point riveted"><div class="rivet-b1"></div><div class="rivet-b2"></div>
+          <div class="t">Yerinde Ölçü ve Keşif</div>
+          <div class="d">Her iş öncesi adresinize gelip doğru ölçüyü biz alıyoruz.</div>
+        </div>
+        <div class="about-point riveted"><div class="rivet-b1"></div><div class="rivet-b2"></div>
+          <div class="t">Kaliteli Malzeme</div>
+          <div class="d">Sertifikalı çelik ve demir profillerle, kalın kaynak işçiliği.</div>
+        </div>
+        <div class="about-point riveted"><div class="rivet-b1"></div><div class="rivet-b2"></div>
+          <div class="t">Montaj Dahil Teslim</div>
+          <div class="d">Üretimden montaja kadar tüm süreç tarafımızca tamamlanır.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cut-divider"></div>
+
+  <section class="block catalog reveal" id="katalog">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="eyebrow">Katalog</div>
+        <h2>Hizmetlerimiz</h2>
+        <p>Talebinize göre ölçüye özel üretilen, kasabanın demircisinden çıkma sağlam işler.</p>
+      </div>
+      <div class="cat-grid">
+
+        <div class="cat-card" onclick="openGallery('pergola')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><line x1="4" y1="14" x2="44" y2="14"/><line x1="10" y1="14" x2="10" y2="42"/><line x1="38" y1="14" x2="38" y2="42"/><line x1="18" y1="14" x2="14" y2="22"/><line x1="26" y1="14" x2="22" y2="22"/><line x1="34" y1="14" x2="30" y2="22"/></svg>
+          <h3>Pergola ve Gölgelikler</h3>
+          <p>Bahçe ve teraslar için metal pergola, gölgelik konstrüksiyonu.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('cati')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><path d="M4 22 24 6l20 16"/><path d="M9 20v20h30V20"/><line x1="16" y1="26" x2="32" y2="26"/><line x1="16" y1="32" x2="32" y2="32"/></svg>
+          <h3>Çatı İşleri</h3>
+          <p>Çelik çatı konstrüksiyonu, kaplama ve çatı tadilat işleri.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('bahcecit')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><line x1="6" y1="16" x2="6" y2="40"/><line x1="14" y1="16" x2="14" y2="40"/><line x1="22" y1="16" x2="22" y2="40"/><line x1="30" y1="16" x2="30" y2="40"/><line x1="38" y1="16" x2="38" y2="40"/><line x1="4" y1="20" x2="40" y2="20"/><line x1="4" y1="30" x2="40" y2="30"/></svg>
+          <h3>Bahçe Çiti</h3>
+          <p>Bahçe ve arazi sınırları için dayanıklı çit tel montajı.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('balkon')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><path d="M6 40h36"/><path d="M10 40V18c0-4 3-7 7-7h14c4 0 7 3 7 7v22"/><line x1="14" y1="24" x2="14" y2="40"/><line x1="22" y1="24" x2="22" y2="40"/><line x1="30" y1="24" x2="30" y2="40"/></svg>
+          <h3>Balkon Korkulukları</h3>
+          <p>Farklı desen seçenekleriyle dayanıklı balkon korkuluk sistemleri.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('pencere')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><rect x="8" y="8" width="32" height="32"/><line x1="8" y1="16" x2="40" y2="16"/><line x1="8" y1="24" x2="40" y2="24"/><line x1="8" y1="32" x2="40" y2="32"/><line x1="16" y1="8" x2="16" y2="40"/><line x1="24" y1="8" x2="24" y2="40"/><line x1="32" y1="8" x2="32" y2="40"/></svg>
+          <h3>Pencere Demirleri</h3>
+          <p>Güvenlik parmaklığı ve dekoratif pencere demiri seçenekleri.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('kapi')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><rect x="12" y="6" width="24" height="38" rx="0"/><line x1="12" y1="44" x2="36" y2="44"/><circle cx="30" cy="25" r="1.6" fill="currentColor" stroke="none"/><line x1="12" y1="16" x2="36" y2="16"/><line x1="12" y1="32" x2="36" y2="32"/></svg>
+          <h3>Demir Kapı</h3>
+          <p>Bina girişleri ve daireler için sağlam, şık demir kapı imalatı.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('bahce')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><path d="M6 44V16l18-10 18 10v28"/><line x1="6" y1="44" x2="42" y2="44"/><line x1="24" y1="10" x2="24" y2="44"/><line x1="6" y1="26" x2="42" y2="26"/></svg>
+          <h3>Bahçe ve Giriş Kapıları</h3>
+          <p>Villa, bahçe ve site girişleri için otomasyona uygun kapı sistemleri.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('merdiven')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><path d="M6 42h8v-8h8v-8h8v-8h8v-8"/><path d="M6 42V34"/></svg>
+          <h3>Merdiven İmalatı</h3>
+          <p>İç ve dış mekan için çelik konstrüksiyon merdiven üretimi.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('ozel')">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"><path d="M10 38l8-8"/><path d="M14 12l22 22-6 6-22-22z"/><circle cx="34" cy="10" r="3"/><path d="M31 13l-3 3"/></svg>
+          <h3>Özel Metal İmalat</h3>
+          <p>Projenize özel çizim ve ölçüye göre metal parça ve konstrüksiyon.</p>
+        </div>
+
+        <div class="cat-card" onclick="openGallery('oluk')">
+          <img class="cat-icon-img" src="/gorseller/oluk-ikon.png" alt="Oluk ve teneke ikonu">
+          <h3>Oluk ve Teneke</h3>
+          <p>Yağmur sularının sızıntısız çatıdan zemine ulaşma sistemi.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="eyebrow">Neden Biz</div>
+        <h2>Kasaba'nın demircisi olmanın verdiği güvenle</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><div class="idx">01</div>
+          <h3>Sağlam İşçilik</h3>
+          <p>Kalın profil ve çift kaynak dikişiyle uzun ömürlü, sağlam imalat.</p>
+        </div>
+        <div class="why-card"><div class="idx">02</div>
+          <h3>Zamanında Teslim</h3>
+          <p>Verdiğimiz teslim tarihine sadık kalır, işi söz verdiğimiz günde bitiririz.</p>
+        </div>
+        <div class="why-card"><div class="idx">03</div>
+          <h3>Yerinde Destek</h3>
+          <p>Montaj sonrası da yanınızdayız; bakım ve onarımda hızlı destek veririz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block before-after-section reveal">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="eyebrow">Dönüşüm</div>
+        <h2>Önce &amp; Sonra Projelerimiz</h2>
+        <p>Eski, yıpranmış veya yenilenmeye ihtiyacı olan alanları atölyemizde yeniden hayata döndürüyoruz.</p>
+      </div>
+
+      <div class="ba-slider-container">
+        <div class="ba-track" id="baTrack">
+
+          <div class="ba-card" onclick="openBeforeAfter('gorseller/once-1.jpg','gorseller/sonra-1.jpg','Şık Bahçe Pergolası')">
+            <div class="ba-images">
+              <div class="ba-img-box">
+                <span class="ba-tag tag-before">Önce</span>
+                <img src="gorseller/once-1.jpg" alt="Pergola - önce" onerror="this.onerror=null;this.src=PH.before">
+              </div>
+              <div class="ba-img-box">
+                <span class="ba-tag tag-after">Sonra</span>
+                <img src="gorseller/sonra-1.jpg" alt="Şık bahçe pergolası - sonra" onerror="this.onerror=null;this.src=PH.after">
+              </div>
+            </div>
+            <div class="ba-info">
+              <h3>Şık Bahçe Pergolası</h3>
+              <p>Bahçe ve teras için ölçüye özel üretilen, fırın boyalı metal pergola.</p>
+            </div>
+          </div>
+
+          <div class="ba-card" onclick="openBeforeAfter('gorseller/once-2.jpg','gorseller/sonra-2.jpg','Çelik Merdiven Restorasyonu')">
+            <div class="ba-images">
+              <div class="ba-img-box">
+                <span class="ba-tag tag-before">Önce</span>
+                <img src="gorseller/once-2.jpg" alt="Eski ahşap merdiven" onerror="this.onerror=null;this.src=PH.before">
+              </div>
+              <div class="ba-img-box">
+                <span class="ba-tag tag-after">Sonra</span>
+                <img src="gorseller/sonra-2.jpg" alt="Çelik konstrüksiyon merdiven" onerror="this.onerror=null;this.src=PH.after">
+              </div>
+            </div>
+            <div class="ba-info">
+              <h3>Çelik Merdiven Restorasyonu</h3>
+              <p>Çürüyen ahşap merdiven omurgası sökülüp yerine fırın boyalı, modern çelik konstrüksiyon merdiven yapıldı.</p>
+            </div>
+          </div>
+
+          <div class="ba-card" onclick="openBeforeAfter('gorseller/once-3.jpg','gorseller/sonra-3.jpg','Balkon Korkuluk Yenileme')">
+            <div class="ba-images">
+              <div class="ba-img-box">
+                <span class="ba-tag tag-before">Önce</span>
+                <img src="gorseller/once-3.jpg" alt="Eski balkon korkuluğu" onerror="this.onerror=null;this.src=PH.before">
+              </div>
+              <div class="ba-img-box">
+                <span class="ba-tag tag-after">Sonra</span>
+                <img src="gorseller/sonra-3.jpg" alt="Yeni lazer kesim korkuluk" onerror="this.onerror=null;this.src=PH.after">
+              </div>
+            </div>
+            <div class="ba-info">
+              <h3>Balkon Korkuluk Yenileme</h3>
+              <p>Güvensiz ve gevşemiş eski korkuluklar sökülerek bina mimarisine uygun sağlam lazer kesim paneller takıldı.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="ba-nav">
+          <button class="ba-btn" onclick="scrollBA(-1)" aria-label="Önceki"><i class="fas fa-arrow-left"></i></button>
+          <button class="ba-btn" onclick="scrollBA(1)" aria-label="Sonraki"><i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Aklınızdaki işi konuşalım</h2>
+        <p>Ölçü almak ve size uygun fiyat teklifi hazırlamak için bize ulaşın.</p>
+      </div>
+      <button class="btn btn-outline" onclick="goPage('contact')">İletişime Geç</button>
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= İLETİŞİM SAYFASI ================= -->
+<div class="page" id="page-contact">
+
+  <section class="contact-hero">
+    <div class="wrap">
+      <div class="eyebrow">İletişim</div>
+      <h1>Bize ulaşın</h1>
+      <p>Ölçü, teklif ve mevcut işleriniz hakkında konuşmak için aşağıdaki bilgilerden ulaşabilir ya da formu doldurabilirsiniz.</p>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0;margin-top:-1px;">
+    <div class="wrap" style="padding-left:0;padding-right:0;max-width:1120px;">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <div>
+              <div class="lt">Atölye Adresi</div>
+              <div class="lv">Davutlar San. Sit. 3. Sok. No:4<br>Kuşadası / Aydın</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a2 2 0 0 1-2 2C9.5 22 2 14.5 2 6a2 2 0 0 1 2-2z"/></svg>
+            <div>
+              <div class="lt">Telefon</div>
+              <div class="lv">
+                0542 657 23 33<small>ORHAN KAVALCI</small><br>
+                0544 657 23 33<small>ORKUN KAVALCI</small>
+              </div>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg>
+            <div>
+              <div class="lt">E-posta</div>
+              <div class="lv">iletisim@kasabademirdograma.com</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <div>
+              <div class="lt">Çalışma Saatleri</div>
+              <div class="hours-table">
+                <div><span>Pazartesi – Cuma</span><span>08:00 – 18:00</span></div>
+                <div><span>Cumartesi</span><span>09:00 – 15:00</span></div>
+                <div><span>Pazar</span><span>Kapalı</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h2>Teklif Formu</h2>
+          <form action="https://formspree.io/f/xzepvkkp" method="POST">
+            <div class="field">
+              <label>Ad Soyad</label>
+              <input type="text" name="Ad Soyad" placeholder="Adınız ve soyadınız" required>
+            </div>
+            <div class="field">
+              <label>Telefon</label>
+              <input type="tel" name="Telefon" placeholder="0 (5__) ___ __ __" required>
+            </div>
+            <div class="field">
+              <label>Mesajınız</label>
+              <textarea name="Mesaj" placeholder="Yapmak istediğiniz işi kısaca anlatın (ör. bahçe kapısı, merdiven korkuluğu vb.)" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Gönder</button>
+          </form>
+          <p class="form-note">Formu gönderdikten sonra en kısa sürede sizinle iletişime geçiyoruz.</p>
+        </div>
+      </div>
+
+      <div class="map-box">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.747146563023!2d27.29614787567165!3d37.74907581364024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bea4446c6d9349%3A0x3f3f43a7aeb22c4!2zRGF2dXRsYXIsIFNhbmF5aSAzLiBTay4sIDA5NDMwIEt1xZ9hZGFzxLEvQXlkxLFu!5e0!3m2!1str!2str!4v1787137348104!5m2!1str!2str"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          title="Atölye konumu">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- Katalog görselleri için galeri kutusu -->
+<div class="modal-overlay" id="galleryModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeGallery()" aria-label="Kapat">✕</button>
+    <h3 id="galleryTitle">Hizmet</h3>
+    <div class="modal-gallery" id="galleryImages"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">Kasaba Demir Doğrama</div>
+    <div class="f-meta">&copy; 2026 Kasaba Demir Doğrama — Tüm hakları saklıdır.</div>
+  </div>
+</footer>
+
+<!-- WhatsApp Butonu -->
+<a href="https://wa.me/905446572333?text=Merhaba,%20bilgi%20almak%20istiyorum"
+   class="whatsapp-btn"
+   target="_blank"
+   rel="noopener"
+   title="WhatsApp ile İletişime Geç"
+   aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Yukarı Çık Butonu -->
+<button class="scroll-to-top" id="scrollBtn" title="Yukarı Çık" aria-label="Yukarı çık">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+  // ========== YER TUTUCU GÖRSELLER ==========
+  const mk = (bg, fg, txt) => 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="100%" height="100%" fill="${bg}"/><text x="50%" y="50%" fill="${fg}" font-family="sans-serif" font-size="20" text-anchor="middle">${txt}</text></svg>`);
+  const PH = {
+    before: mk('#e2e8f0', '#475569', 'Önceki Hal'),
+    after:  mk('#111827', '#ffffff', 'Montaj Sonrası')
+  };
+
+  // ========== SAYFALARI DEĞİŞTİR ==========
+  function goPage(name){
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + name).classList.add('active');
+    document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('active', b.dataset.page === name));
+    window.scrollTo({top: 0, behavior: 'instant'});
+  }
+  document.querySelectorAll('.nav button').forEach(b => {
+    b.addEventListener('click', () => goPage(b.dataset.page));
+  });
+
+  // ========== GALERİ ==========
+  const galleries = {
+    pergola:  { title: "Pergola ve Gölgelikler",  images: ["gorseller/pergola-1.jpg"] },
+    cati:     { title: "Çatı İşleri",             images: ["gorseller/cati-1.jpg"] },
+    bahcecit: { title: "Bahçe Çiti",              images: ["gorseller/telorgu-1.jpg"] },
+    balkon:   { title: "Balkon Korkulukları",     images: ["gorseller/balkon-1.jpg"] },
+    pencere:  { title: "Pencere Demirleri",       images: ["gorseller/pencere-1.jpg"] },
+    kapi:     { title: "Demir Kapı",              images: ["gorseller/kapi-1.jpg", "gorseller/kapi-2.jpg"] },
+    bahce:    { title: "Bahçe ve Giriş Kapıları", images: ["gorseller/bahce-1.jpg", "gorseller/bahce-2.jpg"] },
+    korkuluk: { title: "Korkuluk ve Trabzanlar",  images: ["gorseller/korkuluk-1.jpg"] },
+    merdiven: { title: "Merdiven İmalatı",        images: ["gorseller/merdiven-1.jpg"] },
+    ozel:     { title: "Özel Metal İmalat",       images: ["gorseller/ozel-1.jpg"] },
+    oluk:     { title: "Oluk ve Teneke",          images: ["gorseller/oluk-1.jpg"] }
+  };
+
+  function openGallery(key){
+    const data = galleries[key];
+    document.getElementById('galleryTitle').textContent = data.title;
+    const box = document.getElementById('galleryImages');
+    box.innerHTML = "";
+
+    if (!data.images || data.images.length === 0) {
+      box.innerHTML = `<p class="modal-empty">Bu kategoriye ait henüz görsel eklenmemiştir.</p>`;
+    } else {
+      let failed = 0;
+      data.images.forEach(src => {
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = data.title;
+        img.onerror = function(){
+          this.remove();
+          failed++;
+          if (failed === data.images.length) {
+            box.innerHTML = `<p class="modal-empty">Bu kategoriye ait görseller yakında yüklenecektir.</p>`;
+          }
+        };
+        box.appendChild(img);
+      });
+    }
+
+    document.getElementById('galleryModal').classList.add('active');
+  }
+
+  // Önce / Sonra kartı için büyük görünüm
+  function openBeforeAfter(beforeSrc, afterSrc, title){
+    document.getElementById('galleryTitle').textContent = title;
+    document.getElementById('galleryImages').innerHTML =
+      '<img src="' + beforeSrc + '" alt="Önce" onerror="this.onerror=null;this.src=PH.before">' +
+      '<img src="' + afterSrc + '" alt="Sonra" onerror="this.onerror=null;this.src=PH.after">';
+    document.getElementById('galleryModal').classList.add('active');
+  }
+
+  function closeGallery(){
+    document.getElementById('galleryModal').classList.remove('active');
+  }
+
+  document.getElementById('galleryModal').addEventListener('click', function(e){
+    if (e.target === this) closeGallery();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeGallery();
+  });
+
+  // ========== BUTON HOVER EFEKTİ ==========
+  document.querySelectorAll('.btn').forEach(btn => {
+    btn.addEventListener('mouseover', function(){ this.style.transform = 'scale(1.05)'; });
+    btn.addEventListener('mouseout',  function(){ this.style.transform = 'scale(1)'; });
+  });
+
+  // ========== YUKARI ÇIK BUTONU ==========
+  const scrollBtn = document.getElementById('scrollBtn');
+  window.addEventListener('scroll', function(){
+    scrollBtn.classList.toggle('show', window.scrollY > 200);
+  });
+  scrollBtn.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  // ========== ÖNCE / SONRA KAYDIRMA ==========
+  function scrollBA(direction){
+    const track = document.getElementById('baTrack');
+    const cardWidth = track.querySelector('.ba-card').offsetWidth + 24;
+    track.scrollBy({left: direction * cardWidth, behavior: 'smooth'});
+  }
+
+  // ========== SAYAÇ ANİMASYONU ==========
+  function animateCount(el){
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const duration = 1500;
+    const startTime = performance.now();
+    function tick(now){
+      const progress = Math.min((now - startTime) / duration, 1);
+      const current = Math.floor(progress * target);
+      el.textContent = current.toLocaleString('tr-TR') + suffix;
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const statObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        document.querySelectorAll('.num[data-target]').forEach(animateCount);
+        statObserver.disconnect();
+      }
+    });
+  }, {threshold: 0.4});
+
+  const statStrip = document.querySelector('.stat-strip');
+  if (statStrip) statObserver.observe(statStrip);
+
+  // ========== KAYDIRMA İLE BELİRME ==========
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      entry.target.classList.toggle('visible', entry.isIntersecting);
+    });
+  }, {threshold: 0.15});
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
