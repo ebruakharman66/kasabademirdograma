@@ -748,15 +748,15 @@ footer .f-meta{font-size:12.5px;}
 
   // ========== GALERİ ==========
   const galleries = {
-    pergola:  { title: "Pergola ve Gölgelikler",  images: ["gorseller/pergola-1.jpg"] },
+    pergola:  { title: "Pergola ve Gölgelikler",  images: ["gorseller/pergola-1.jpg" , "gorseller/pergola-2.jpg"] },
     cati:     { title: "Çatı İşleri",             images: ["gorseller/cati-1.jpg"] },
     bahcecit: { title: "Bahçe Çiti",              images: ["gorseller/telorgu-1.jpg"] },
     balkon:   { title: "Balkon Korkulukları",     images: ["gorseller/balkon-1.jpg"] },
     pencere:  { title: "Pencere Demirleri",       images: ["gorseller/pencere-1.jpg"] },
     kapi:     { title: "Demir Kapı",              images: ["gorseller/kapi-1.jpg", "gorseller/kapi-2.jpg"] },
-    bahce:    { title: "Bahçe ve Giriş Kapıları", images: ["gorseller/bahce-1.jpg", "gorseller/bahce-2.jpg"] },
+    bahce:    { title: "Bahçe ve Giriş Kapıları", images: ["gorseller/bahcekapi-1.jpg", "gorseller/bahcekapi-2.jpg"] },
     korkuluk: { title: "Korkuluk ve Trabzanlar",  images: ["gorseller/korkuluk-1.jpg"] },
-    merdiven: { title: "Merdiven İmalatı",        images: ["gorseller/merdiven-1.jpg"] },
+    merdiven: { title: "Merdiven İmalatı",        images: ["gorseller/merdiven-1.jpg" , "gorseller/merdiven-2.jpg"] },
     ozel:     { title: "Özel Metal İmalat",       images: ["gorseller/ozel-1.jpg"] },
     oluk:     { title: "Oluk ve Teneke",          images: ["gorseller/oluk-1.jpg"] }
   };
